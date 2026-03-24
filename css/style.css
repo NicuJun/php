@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 16px;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.wrapper {
+    display: flex;
+    flex: 1;
+}
+
+aside {
+    background: #f0f0f0;
+    width: 200px;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+}
+
+main {
+    flex: 1;
+    padding: 30px;
+    background: #fff;
+}
+
+main h1 {
+    margin-bottom: 16px;
+    color: #222;
+}
+
+main h2 {
+    margin: 20px 0 10px;
+    color: #333;
+}
+
+main p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #444;
+}
+
+main ul {
+    margin: 12px 0 20px 20px;
+    color: #444;
+}
+
+main ul li {
+    margin-bottom: 6px;
+}
+
+main button {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+main button:hover {
+    background: #555;
+}
+
+main code {
+    background: #eee;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+footer {
+    background: #333;
+    color: white;
+    padding: 16px 24px;
+    text-align: center;
+}
